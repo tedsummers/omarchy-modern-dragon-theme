@@ -1,10 +1,16 @@
 # Modern Dragon
 
-Dark [Omarchy](https://omarchy.org/) theme built on the Sakurazuki palette, featuring a 4K dragon wallpaper and a seamless silent 4K video intro powered by Omarchy's wallpaper engine (`owe`).
+Dark [Omarchy](https://omarchy.org/) theme built on the Sakurazuki palette, featuring 4K dragon wallpapers and a seamless silent 4K video intro powered by Omarchy's wallpaper engine (`owe`).
 
 ![Modern Dragon Desktop Preview](preview/desktop.jpg)
 
 ![Modern Dragon Wallpaper](backgrounds/JSD.png)
+
+![Modern Dragon — Moonlit Pagoda](backgrounds/dragon-moonlit-pagoda.jpg)
+
+![Modern Dragon — Waterfall Sanctuary](backgrounds/dragon-waterfall-sanctuary.jpg)
+
+![Modern Dragon — Celestial Palace](backgrounds/dragon-celestial-palace.jpg)
 
 ## Installation
 
